@@ -902,7 +902,7 @@ a {
   height: 90px;
   padding: 0.5rem 0.6rem;
   flex-wrap: nowrap;
-  background: rgba(159, 232, 112, 0.8) !important;
+  background: rgba(255, 255, 255, 0.8) !important;
   left: 0;
   right: 0;
   -webkit-box-pack: justify;
@@ -914,7 +914,7 @@ a {
   align-items: center;
   border-radius: 100vw;
   margin-top: 1rem;
-  background-color: #9fe870;
+  background-color: #ffffff;
   box-shadow: 0 30px 60px 0 rgba(27, 31, 10, 0.08);
 }
 @media (max-width: 992px) {
@@ -943,8 +943,8 @@ a {
   border-radius: 1.5rem;
   transition: .3s all !important;
   min-width: auto;
-  background: #9fe870;
-  background: rgba(159, 232, 112, 0.8) !important;
+  background: #ffffff;
+  background: rgba(255, 255, 255, 0.8) !important;
 }
 .cid-uYzCovvTfd .nav-item:focus,
 .cid-uYzCovvTfd .nav-link:focus {
@@ -1106,7 +1106,7 @@ a {
   padding: 0.667em 1.667em;
 }
 .cid-uYzCovvTfd .navbar.navbar-expand-lg .dropdown .dropdown-menu {
-  background: #9fe870;
+  background: #ffffff;
 }
 .cid-uYzCovvTfd .navbar.navbar-expand-lg .dropdown .dropdown-menu .dropdown-submenu {
   margin: 0;
@@ -1270,10 +1270,10 @@ a {
     width: 100%;
     padding: 1rem;
     border-radius: 1.5rem;
-    background: #9fe870;
+    background: #ffffff;
     opacity: 1;
-    border-color: rgba(159, 232, 112, 0.8) !important;
-    background: rgba(159, 232, 112, 0.8) !important;
+    border-color: rgba(255, 255, 255, 0.8) !important;
+    background: rgba(255, 255, 255, 0.8) !important;
     backdrop-filter: blur(8px);
   }
   .cid-uYzCovvTfd .navbar-nav .nav-item .nav-link::after {
@@ -1396,6 +1396,10 @@ a {
 .cid-uYwkXhuo9q .image-wrapper img {
   width: 100%;
   object-fit: cover;
+}
+.cid-uYwkXhuo9q .card-title,
+.cid-uYwkXhuo9q .card-box {
+  color: #0c2c68;
 }
 .cid-uYzy0M0nMR {
   z-index: 1000;
@@ -2009,7 +2013,7 @@ a {
   flex-flow: column nowrap;
 }
 .cid-uYww6ctHb8 .mbr-section-title {
-  color: #232323;
+  color: #0c2c68;
 }
 .cid-uYww6ctHb8 .mbr-text,
 .cid-uYww6ctHb8 .mbr-section-btn {
@@ -2017,7 +2021,7 @@ a {
   text-align: center;
 }
 .cid-uYww6ctHb8 .item-title {
-  color: #232323;
+  color: #0c2c68;
   text-align: center;
 }
 .cid-uYww6ctHb8 .content-head {
@@ -2057,6 +2061,12 @@ a {
 }
 .cid-uYww8jXDOz .img-wrapper img {
   width: 6rem;
+}
+.cid-uYww8jXDOz .mbr-section-title {
+  color: #0c2c68;
+}
+.cid-uYww8jXDOz .card-title {
+  color: #0c2c68;
 }
 .cid-uYzAO2l2L2 {
   z-index: 1000;
@@ -2109,7 +2119,6 @@ a {
   margin: auto;
   margin-left: 0;
   margin-left: auto;
-  margin-right: 0;
 }
 .cid-uYzAO2l2L2 .navbar-nav .nav-item {
   padding: 0 !important;
@@ -2220,8 +2229,8 @@ a {
   border-radius: 1.5rem;
   transition: 0.3s all !important;
   min-width: auto;
-  background: #393193;
-  background: rgba(57, 49, 147, 0.8) !important;
+  background: #a0e1e1;
+  background: rgba(160, 225, 225, 0.8) !important;
 }
 .cid-uYzAO2l2L2 .nav-item:focus,
 .cid-uYzAO2l2L2 .nav-link:focus {
@@ -2383,7 +2392,7 @@ a {
   padding: 0.667em 1.667em;
 }
 .cid-uYzAO2l2L2 .navbar.navbar-expand-lg .dropdown .dropdown-menu {
-  background: #393193;
+  background: #a0e1e1;
 }
 .cid-uYzAO2l2L2 .navbar.navbar-expand-lg .dropdown .dropdown-menu .dropdown-submenu {
   margin: 0;
@@ -2463,10 +2472,10 @@ a {
 }
 .cid-uYzAO2l2L2 .navbar-dropdown {
   padding: 0;
-  background: rgba(57, 49, 147, 0.8) !important;
+  background: rgba(160, 225, 225, 0.8) !important;
 }
 .cid-uYzAO2l2L2 .opacityScroll {
-  background: #393193 !important;
+  background: #a0e1e1 !important;
 }
 .cid-uYzAO2l2L2 a.nav-link {
   display: flex;
@@ -2551,10 +2560,10 @@ a {
     width: 100%;
     padding: 1rem;
     border-radius: 1.5rem;
-    background: #393193;
+    background: #a0e1e1;
     opacity: 1;
-    border-color: rgba(57, 49, 147, 0.8) !important;
-    background: rgba(57, 49, 147, 0.8) !important;
+    border-color: rgba(160, 225, 225, 0.8) !important;
+    background: rgba(160, 225, 225, 0.8) !important;
     backdrop-filter: blur(8px);
   }
   .cid-uYzAO2l2L2 .navbar-nav .nav-item .nav-link::after {
@@ -2634,8 +2643,8 @@ a {
 }
 .cid-uYwzDDjUwq {
   padding-top: 5rem;
-  padding-bottom: 5rem;
-  background-color: #ffffff;
+  padding-bottom: 4rem;
+  background-image: url("../../../assets/images/descarga202-720x402.jpg");
 }
 .cid-uYwzDDjUwq .mbr-fallback-image.disabled {
   display: none;
@@ -2674,11 +2683,82 @@ a {
 }
 .cid-uYwzDDjUwq .card-title,
 .cid-uYwzDDjUwq .card-box {
-  text-align: left;
-  color: #000000;
+  text-align: center;
+  color: #0c2c68;
 }
 .cid-uYwzDDjUwq .image-wrapper img {
   width: 100%;
+}
+.cid-uZNvbh8eOT {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  background-color: #a0e1e1;
+}
+.cid-uZNvbh8eOT img,
+.cid-uZNvbh8eOT .item-img {
+  width: 100%;
+  height: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.cid-uZNvbh8eOT .item:focus,
+.cid-uZNvbh8eOT span:focus {
+  outline: none;
+}
+.cid-uZNvbh8eOT .item {
+  margin-bottom: 2rem;
+}
+@media (max-width: 767px) {
+  .cid-uZNvbh8eOT .item {
+    margin-bottom: 1rem;
+  }
+}
+.cid-uZNvbh8eOT .item-content {
+  margin-top: 2rem;
+  padding: 0 2.25rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .cid-uZNvbh8eOT .item-content {
+    padding: 0 1.5rem 1.5rem;
+    padding-top: 1rem;
+    margin-top: 1rem;
+  }
+}
+@media (max-width: 767px) {
+  .cid-uZNvbh8eOT .item-content {
+    padding: 2rem 1.5rem;
+    padding-top: 1rem;
+    margin-top: 1rem;
+  }
+}
+.cid-uZNvbh8eOT .item-wrapper {
+  position: relative;
+  background: #ffffff;
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+}
+.cid-uZNvbh8eOT .item-wrapper .item-footer {
+  margin-top: auto;
+}
+.cid-uZNvbh8eOT .mbr-section-title {
+  color: #000000;
+}
+.cid-uZNvbh8eOT .item-title {
+  text-align: left;
+}
+.cid-uZNvbh8eOT .item-subtitle {
+  text-align: left;
+}
+.cid-uZNvbh8eOT .mbr-text,
+.cid-uZNvbh8eOT .item .mbr-section-btn {
+  text-align: left;
+}
+.cid-uZNvbh8eOT .content-head {
+  max-width: 800px;
 }
 .cid-uYzBlRPNJj {
   z-index: 1000;
@@ -2802,7 +2882,7 @@ a {
   height: 90px;
   padding: 0.5rem 0.6rem 0.5rem 1rem;
   flex-wrap: nowrap;
-  background: rgba(255, 160, 160, 0.8) !important;
+  background: rgba(119, 135, 165, 0.8) !important;
   left: 0;
   right: 0;
   -webkit-box-pack: justify;
@@ -2814,7 +2894,7 @@ a {
   align-items: center;
   border-radius: 100vw;
   margin-top: 1rem;
-  background-color: #ffa0a0;
+  background-color: #7787a5;
   box-shadow: 0 30px 60px 0 rgba(27, 31, 10, 0.08);
 }
 @media (max-width: 992px) {
@@ -2842,8 +2922,8 @@ a {
   border-radius: 1.5rem;
   transition: 0.3s all !important;
   min-width: auto;
-  background: #ffa0a0;
-  background: rgba(255, 160, 160, 0.8) !important;
+  background: #7787a5;
+  background: rgba(119, 135, 165, 0.8) !important;
 }
 .cid-uYzBlRPNJj .nav-item:focus,
 .cid-uYzBlRPNJj .nav-link:focus {
@@ -3005,7 +3085,7 @@ a {
   padding: 0.667em 1.667em;
 }
 .cid-uYzBlRPNJj .navbar.navbar-expand-lg .dropdown .dropdown-menu {
-  background: #ffa0a0;
+  background: #7787a5;
 }
 .cid-uYzBlRPNJj .navbar.navbar-expand-lg .dropdown .dropdown-menu .dropdown-submenu {
   margin: 0;
@@ -3169,10 +3249,10 @@ a {
     width: 100%;
     padding: 1rem;
     border-radius: 1.5rem;
-    background: #ffa0a0;
+    background: #7787a5;
     opacity: 1;
-    border-color: rgba(255, 160, 160, 0.8) !important;
-    background: rgba(255, 160, 160, 0.8) !important;
+    border-color: rgba(119, 135, 165, 0.8) !important;
+    background: rgba(119, 135, 165, 0.8) !important;
     backdrop-filter: blur(8px);
   }
   .cid-uYzBlRPNJj .navbar-nav .nav-item .nav-link::after {
@@ -3492,6 +3572,9 @@ a {
 .cid-uYwDHyGAGq .content-head {
   max-width: 800px;
 }
+.cid-uYwDHyGAGq H3 {
+  color: #0c2c68;
+}
 .cid-uYwG2FlIHo {
   padding-top: 6rem;
   padding-bottom: 6rem;
@@ -3753,6 +3836,9 @@ a {
 .cid-uYwG2FlIHo .content-head {
   max-width: 800px;
 }
+.cid-uYwG2FlIHo H3 {
+  color: #0c2c68;
+}
 .cid-uYwBRUMNBF {
   padding-top: 6rem;
   padding-bottom: 6rem;
@@ -3807,7 +3893,7 @@ a {
   color: #000000;
 }
 .cid-uYwBRUMNBF .mbr-section-title {
-  color: #000000;
+  color: #0c2c68;
   text-align: center;
 }
 .cid-uYwBRUMNBF .mbr-number {
